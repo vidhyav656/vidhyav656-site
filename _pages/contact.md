@@ -1,11 +1,16 @@
 ---
-title: "Contact"
+layout: portfolio
+title: Contact
+description: "For a talk, workshop or hackathon, send me the date, audience, format and what you’d like people to take away. For a technical conversation, tell me what you’ve tried so…"
 permalink: /contact/
-description: "Get in touch with Vidhya Venkatesan about frontend development and Liferay."
 ---
-
-I welcome conversations about frontend development, Liferay, and CMS projects. If you have a project in mind, include a little about what you're building and where you could use help.
-
-- [Email me](mailto:{{ site.author.email }})
-- [Connect on LinkedIn](https://www.linkedin.com/in/vidhyav656/)
-- [Find me on GitHub](https://github.com/vidhyav656)
+<div class="page">
+<small>Contact · Mumbai, India</small>
+<h1>What are you <em>working on?</em>
+</h1>
+<p>For a talk, workshop or hackathon, send me the date, audience, format and what you’d like people to take away. For a technical conversation, tell me what you’ve tried so far.</p>
+<div class="actions">
+<a class="primary" href="mailto:{{ site.author.email }}">Email me ↗</a>
+<a href="https://www.linkedin.com/in/vidhyav656/">Connect on LinkedIn ↗</a>
+</div>
+</div>
