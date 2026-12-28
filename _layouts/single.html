@@ -3,10 +3,10 @@ layout: portfolio
 ---
 <article class="post">
   {% if page.date %}
-    <small><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time></small>
+    <small><a href="{{ '/about/' | relative_url }}">{{ site.name | escape }}</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time></small>
   {% endif %}
   <h1>{{ page.title | escape }}</h1>
-  {{ content }}
+  {{ content | replace: '<pre class="highlight">', '<pre class="highlight" tabindex="0" aria-label="Scrollable code example">' }}
   {% if page.collection == "posts" %}
     <nav aria-label="More writing">
       <a href="{{ '/writing/' | relative_url }}">All writing</a>
