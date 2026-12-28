@@ -23,4 +23,15 @@ permalink: /work/
 <h2>How I use AI to investigate a problem</h2>
 <p>Suppose a page works in one environment and fails in another. I give the model a fictional example and ask it to separate observations from assumptions. Then I ask which single check would rule out each explanation. I verify the answer against the actual behaviour myself.</p>
 </article>
+<h2 id="projects">Personal projects &amp; open source</h2>
+<p>Outside my enterprise work, I enjoy experimenting with small useful tools, building in public and turning what I learn into resources others can use.</p>
+<div class="event-grid">
+<article><small>Open-source project</small><h3>Password generator</h3><p>A lightweight tool for generating random passwords.</p><a href="https://github.com/vidhyav656/password-generator">View the repository →</a></article>
+<article><small>Open-source catalog</small><h3>Black Friday &amp; Cyber Monday Deals</h3><p>A curated catalog maintained with structured data and automated catalog checks.</p><a href="https://github.com/vidhyav656/BlackFridayDeals">Explore the catalog source →</a></article>
+<article><small>Learning resource</small><h3>Placement preparation</h3><p>Resources for students planning their skill development and preparing for placements.</p><a href="https://github.com/vidhyav656/placement-preparation">Explore the materials →</a></article>
+<article><small>Personal portfolio</small><h3>My Jekyll website</h3><p>My own place to document projects, write technical guides and share my community journey.</p><a href="https://github.com/vidhyav656/vidhyav656-site">Explore the source →</a></article>
+<article><small>In development</small><h3>ToolMint</h3><p>An experiment in making everyday web tools simple, free and easy to use.</p></article>
+<article><small>In preparation for free release</small><h3>AI Productivity Toolkit</h3><p>A collection of practical AI workflows, prompts and templates for everyday work. No sales or checkout.</p><a href="{{ '/writing/' | relative_url }}#newsletter">Follow my learning notes →</a></article>
+</div>
+<p>I share these projects and examples in my personal capacity.</p>
 </div>
