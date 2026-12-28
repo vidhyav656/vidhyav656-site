@@ -63,6 +63,12 @@
     script.async=true;
     script.id='portfolio-ga';
     script.src='https://www.googletagmanager.com/gtag/js?id='+id;
+    document.addEventListener('click',function(event){
+      const link=event.target.closest('a[download]');
+      if(link && link.download.endsWith('.zip')){
+        gtag('event','resource_download_click',{file_name:link.download,file_extension:'zip'});
+      }
+    });
     document.head.appendChild(script);
   }
   if(choice==='yes') enable();
