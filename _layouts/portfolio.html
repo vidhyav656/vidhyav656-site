@@ -20,6 +20,12 @@
 {% endfor %}
 </nav>
 </header>
+{% unless is_error %}
+<aside aria-label="Newsletter" style="padding:12px 4%;text-align:center;background:#103e3c;color:white;line-height:1.6">
+<strong>Build. Learn. Automate.</strong> · Practical AI and developer stories
+<a style="color:white;text-decoration:underline;margin-left:.6em" href="https://www.linkedin.com/newsletters/build-learn-automate-7543016381605343233/">Subscribe on LinkedIn ↗</a>
+</aside>
+{% endunless %}
 <main id="main" tabindex="-1">
 {% unless page.url == '/' or is_error %}
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -31,6 +37,14 @@
 </nav>
 {% endunless %}
 {{ content }}
+{% if page.url contains '/blog/' or page.url == '/resources/' or page.url == '/writing/' %}
+<section aria-label="Practice exercises">
+<h2>Try it yourself</h2>
+<div class="pair">
+<article><small>AI Productivity Toolkit</small><h3>Check the decisions in your notes</h3><p>Spot an invented deadline before it becomes a promise.</p><a href="/linkedin/notes/">Try the meeting exercise →</a><br><a href="/resources/ai-productivity-toolkit/">Free toolkit</a></article>
+<article><small>Repro</small><h3>Test a long headline on mobile</h3><p>Give a maintainer a small example they can repeat.</p><a href="/linkedin/bug-report/">Write the bug report →</a><br><a href="/resources/repro/">Free worksheet</a></article>
+</div></section>
+{% endif %}
 </main>
 <footer>
 <a href="{{ '/contact/' | relative_url }}">Get in touch →</a>
@@ -41,7 +55,7 @@
 </footer>
 <details id="site-stats">
 <summary style="cursor:pointer">Analytics preferences</summary>
-<p>Allow Google Analytics cookies to measure visits, referral campaigns and download clicks? Optional. Change your choice here anytime.</p>
+<p>Allow Google Analytics cookies to measure visits, referral campaigns, newsletter clicks and download clicks? Optional. Change your choice here anytime.</p>
 <button type="button" id="stats-yes">Allow</button>
 <button type="button" id="stats-no">Decline</button>
 <span role="status" id="stats-state"></span>
@@ -64,7 +78,10 @@
     script.id='portfolio-ga';
     script.src='https://www.googletagmanager.com/gtag/js?id='+id;
     document.addEventListener('click',function(event){
-      const link=event.target.closest('a[download]');
+      const link=event.target.closest('a');
+      if(link && link.href.startsWith('https://www.linkedin.com/newsletters/')){
+        gtag('event','newsletter_click',{placement:link.closest('aside')?'banner':'page'});
+      }
       if(link && link.download.endsWith('.zip')){
         gtag('event','resource_download_click',{file_name:link.download,file_extension:'zip'});
       }
