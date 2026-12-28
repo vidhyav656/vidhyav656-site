@@ -39,5 +39,51 @@
 <a href="{{ '/writing/' | relative_url }}#newsletter">Newsletter</a>
 <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
 </footer>
+<details id="site-stats">
+<summary style="cursor:pointer">Analytics preferences</summary>
+<p>Allow Google Analytics cookies to measure visits, referral campaigns and download clicks? Optional. Change your choice here anytime.</p>
+<button type="button" id="stats-yes">Allow</button>
+<button type="button" id="stats-no">Decline</button>
+<span role="status" id="stats-state"></span>
+</details>
+<script>
+(function(){
+  const id='G-9V726VVJS0', key='portfolio-analytics';
+  const status=document.getElementById('stats-state');
+  let choice;
+  try { choice=localStorage.getItem(key); } catch(e) {}
+  function enable(){
+    status.textContent='Allowed';
+    if(document.getElementById('portfolio-ga')) return;
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag('js',new Date());
+    gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});
+    const script=document.createElement('script');
+    script.async=true;
+    script.id='portfolio-ga';
+    script.src='https://www.googletagmanager.com/gtag/js?id='+id;
+    document.head.appendChild(script);
+  }
+  if(choice==='yes') enable();
+  else status.textContent=choice==='no'?'Declined':'Off';
+  document.getElementById('stats-yes').onclick=function(){
+    try{ localStorage.setItem(key,'yes'); }catch(e){}
+    enable();
+  };
+  document.getElementById('stats-no').onclick=function(){
+    window['ga-disable-'+id]=true;
+    try{localStorage.setItem(key,'no');}catch(e){}
+    for(const name of ['_ga','_ga_9V726VVJS0']){
+      for(const domain of ['',';domain=vidhyav656.tech']){
+        document.cookie=name+'=;Max-Age=0;path=/'+domain;
+      }
+    }
+    status.textContent='Declined';
+    if(document.getElementById('portfolio-ga')) location.reload();
+    else window['ga-disable-'+id]=false;
+  };
+})();
+</script>
 </body>
 </html>
