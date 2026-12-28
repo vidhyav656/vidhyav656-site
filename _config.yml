@@ -15,7 +15,7 @@ title                    : "Vidhya Venkatesan"
 title_separator          : "|"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Vidhya Venkatesan"
-description              : "Portfolio and technical writing by Vidhya Venkatesan, a frontend developer specializing in Liferay and responsive CMS websites."
+description              : "Vidhya Venkatesan shares enterprise web projects, practical AI examples and developer community work in Mumbai."
 url                      : "https://vidhyav656.tech"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -69,7 +69,7 @@ google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
 # SEO Related
-google_site_verification :
+google_site_verification : "mn5GzKVM6z9yaOioY3R1IrsK7d8RKdSojGGX_MN7pqg"
 bing_site_verification   :
 naver_site_verification  :
 yandex_site_verification :
@@ -100,7 +100,7 @@ analytics:
 author:
   name             : "Vidhya Venkatesan"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Frontend developer specializing in Liferay, responsive design, and CMS websites."
+  bio              : "Technical lead, developer mentor and open source community organiser in Mumbai."
   location         : "Mumbai, India"
   email            : "vidhyav656@gmail.com"
   links:
@@ -142,6 +142,7 @@ footer:
 include:
   - .htaccess
 exclude:
+  - _planning
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
@@ -203,14 +204,11 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins (previously gems:)
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
@@ -218,7 +216,6 @@ plugins:
 
 # mimic GitHub Pages with --safe
 whitelist:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed

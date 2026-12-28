@@ -1,0 +1,30 @@
+---
+layout: portfolio
+title: Repro bug report worksheet
+product: Repro
+archive: /resources/downloads/Repro.zip
+description: "Learn to write a reproducible bug report with a free offline worksheet, a worked example and Markdown export."
+---
+<a href="{{ '/resources/' | relative_url }}">← All free resources</a>
+<h1>Repro<em>.</em></h1>
+<p>Help another contributor reproduce a bug. This offline worksheet checks for missing fields, repeated steps and identical outcomes before you export your report as Markdown.</p>
+{% include resource-download.html %}
+<div class="pair">
+  <article>
+    <small>Try it / A reset filter</small>
+    <h2>What did you expect?</h2>
+    <p>Open a list with one active task and one completed task. Choose Completed. Refresh the page. Both tasks appear.</p>
+    <p>Separate the expected result from what happened.</p>
+    <details><summary>Compare your answer</summary>
+      <p><strong>Expected</strong> — Only the completed task stays visible.</p>
+      <p><strong>Actual</strong> — Both tasks appear after refresh.</p>
+    </details>
+  </article>
+  <article>
+    <small>Inside the ZIP</small>
+    <h2>Draft a report</h2>
+    <p>Extract the ZIP, open <code>Repro.html</code> and choose Load example. Clear the sample to write your own report. Download the Markdown before closing the tab.</p>
+    <p>Nothing is submitted automatically. Remove private details and check for existing issues before sharing.</p>
+  </article>
+</div>
+{% include resource-newsletter.html %}

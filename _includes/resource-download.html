@@ -1,0 +1,16 @@
+{% assign archive = site.static_files | where: "path", page.archive | first %}
+{% assign filename = page.archive | split: '/' | last %}
+{% assign embedded = site.data.resource_archives[filename] %}
+{% if archive or embedded %}
+  <div class="actions">
+    {% if archive %}
+      <a class="primary" download="{{ filename | escape }}" href="{{ page.archive | relative_url }}">Download {{ page.product | escape }} (ZIP)</a>
+    {% else %}
+      <a class="primary" download="{{ filename | escape }}" href="data:application/zip;base64,{{ embedded.base64 }}">Download {{ page.product | escape }} (ZIP)</a>
+    {% endif %}
+    <span>Free for personal learning{% if embedded %} · {{ embedded.size_label }}{% endif %}</span>
+  </div>
+  {% if embedded %}<details class="download-details"><summary>File details and checksum</summary><p>Filename: <code>{{ filename | escape }}</code></p><p>SHA-256: <code>{{ embedded.sha256 }}</code></p></details>{% endif %}
+{% else %}
+  <p><strong>Download temporarily unavailable.</strong> You can still try the exercise below.</p>
+{% endif %}

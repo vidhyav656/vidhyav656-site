@@ -1,10 +1,13 @@
-# main links
 main:
-  - title: "Selected Work"
+  - title: Work
     url: /work/
-  - title: "Writing"
+  - title: Speaking & community
+    url: /speaking/
+  - title: Resources
+    url: /resources/
+  - title: Writing
     url: /writing/
-  - title: "About"
+  - title: About
     url: /about/
-  - title: "Contact"
+  - title: Contact
     url: /contact/

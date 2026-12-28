@@ -1,0 +1,43 @@
+---
+---
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% include portfolio-seo.html %}
+<link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="Vidhya Venkatesan">
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo"{% if page.url == '/' %} aria-current="page"{% endif %} href="{{ '/' | relative_url }}">
+<b aria-hidden="true">V</b> Vidhya Venkatesan</a>
+<nav aria-label="Main">
+{% for item in site.data.navigation.main %}
+<a class="nav-link" href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+{% endfor %}
+</nav>
+</header>
+<main id="main" tabindex="-1">
+{% unless page.url == '/' or is_error %}
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<ol>
+<li><a href="{{ '/' | relative_url }}">Home</a></li>
+{% if parent_url != '' %}<li><span aria-hidden="true">/</span><a href="{{ parent_url | relative_url }}">{{ parent_label | escape }}</a></li>{% endif %}
+<li><span aria-hidden="true">/</span><span aria-current="page">{{ page.title | escape }}</span></li>
+</ol>
+</nav>
+{% endunless %}
+{{ content }}
+</main>
+<footer>
+<a href="{{ '/contact/' | relative_url }}">Get in touch →</a>
+<a href="https://www.linkedin.com/in/vidhyav656/">LinkedIn</a>
+<a href="https://github.com/vidhyav656">GitHub</a>
+<a href="{{ '/writing/' | relative_url }}#newsletter">Newsletter</a>
+<a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+</footer>
+</body>
+</html>
