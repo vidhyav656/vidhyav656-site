@@ -3,12 +3,11 @@ main:
     url: /work/
   - title: Speaking & community
     url: /speaking/
-  - title: Writing
-    url: /writing/
   - title: Resources
     url: /resources/
+  - title: Writing
+    url: /writing/
   - title: About
     url: /about/
   - title: Contact
     url: /contact/
-
