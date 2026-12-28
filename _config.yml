@@ -69,7 +69,7 @@ google:
   search_engine_id       : # YOUR_SEARCH_ENGINE_ID
   instant_search         : # false (default), true
 # SEO Related
-google_site_verification :
+google_site_verification : "mn5GzKVM6z9yaOioY3R1IrsK7d8RKdSojGGX_MN7pqg"
 bing_site_verification   :
 naver_site_verification  :
 yandex_site_verification :
