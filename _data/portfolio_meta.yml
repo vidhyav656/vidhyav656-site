@@ -1,0 +1,37 @@
+# Page-specific search and share copy. Keep entries aligned with visible content.
+"/":
+  title: "Vidhya Venkatesan — Technical Lead & Developer Community Builder"
+  description: "Vidhya Venkatesan is a Mumbai-based technical lead, open source community organiser, speaker and mentor. Explore her projects, writing and free AI resources."
+"/about/":
+  title: "About Vidhya Venkatesan — Technical Leadership & Community"
+  description: "Meet Vidhya, a technical lead in Mumbai with experience in web development, Liferay, infrastructure, developer education and open source communities."
+"/work/":
+  title: "Projects & Technical Work — Vidhya Venkatesan"
+  description: "Explore enterprise web projects, a Liferay component, open source repositories, personal tools and free developer resources by Vidhya Venkatesan."
+"/work/international-websites/":
+  title: "24 International Office Websites — Vidhya Venkatesan"
+  description: "A portfolio case study on Vidhya Venkatesan’s frontend work across 24 international State Bank of India office websites and responsive CMS design."
+"/speaking/":
+  title: "Speaking, Mentoring & Community — Vidhya Venkatesan"
+  description: "Explore Vidhya’s FOSS United Mumbai journey, GitTogether talk, student workshops, MumbaiHacks mentoring and Observability Hackathon judging."
+"/writing/":
+  title: "Technical Writing & Build. Learn. Automate. — Vidhya Venkatesan"
+  description: "Read practical guides on Liferay, Jekyll, developer careers and AI. Explore Vidhya Venkatesan’s free weekly LinkedIn newsletter Build. Learn. Automate."
+"/contact/":
+  title: "Contact Vidhya Venkatesan — Speaking & Mentoring"
+  description: "Contact Mumbai-based technical lead Vidhya Venkatesan about tech talks, workshops, open source events, hackathon mentoring and developer education."
+"/resources/":
+  title: "Free AI & Developer Resources — Vidhya Venkatesan"
+  description: "Explore the free AI Productivity Toolkit and Repro bug report worksheet. Try practical exercises and download the original learning materials."
+"/resources/ai-productivity-toolkit/":
+  title: "Free AI Productivity Toolkit — Vidhya Venkatesan"
+  description: "Download the free AI Productivity Toolkit with 100 prompts, ten workflows, a quick-start guide and a productivity tracker for technical professionals."
+"/resources/repro/":
+  title: "Free Repro Bug Report Worksheet — Vidhya Venkatesan"
+  description: "Download Repro, a free offline bug report worksheet. Practise separating expected and actual behaviour, write reproducible steps and export Markdown."
+"/blog/boost-your-web-dev-career-with-your-github-profile":
+  title: "Boost Your Web Dev Career with Your GitHub Profile — Vidhya Venkatesan"
+  description: "Learn how to improve your GitHub profile with relevant repositories, a clear bio, useful project READMEs and examples of your web development work."
+"/404.html":
+  title: "Page not found — Vidhya Venkatesan"
+  description: "Find your way back to Vidhya Venkatesan’s portfolio, projects, writing and free resources."
