@@ -31,7 +31,8 @@ permalink: /work/
 <article><small>Learning resource</small><h3>Placement preparation</h3><p>Resources for students planning their skill development and preparing for placements.</p><a href="https://github.com/vidhyav656/placement-preparation">Explore the materials →</a></article>
 <article><small>Personal portfolio</small><h3>My Jekyll website</h3><p>My own place to document projects, write technical guides and share my community journey.</p><a href="https://github.com/vidhyav656/vidhyav656-site">Explore the source →</a></article>
 <article><small>In development</small><h3>ToolMint</h3><p>An experiment in making everyday web tools simple, free and easy to use.</p></article>
-<article><small>In preparation for free release</small><h3>AI Productivity Toolkit</h3><p>A collection of practical AI workflows, prompts and templates for everyday work. No sales or checkout.</p><a href="{{ '/writing/' | relative_url }}#newsletter">Follow my learning notes →</a></article>
+<article><small>Free learning resource</small><h3>AI Productivity Toolkit</h3><p>Practical AI workflows, prompts and templates for everyday work.</p><a href="{{ '/resources/ai-productivity-toolkit/' | relative_url }}">Try the toolkit exercise →</a></article>
+<article><small>Free learning resource</small><h3>Repro</h3><p>A worksheet for writing clear, reproducible bug reports.</p><a href="{{ '/resources/repro/' | relative_url }}">Try the bug report exercise →</a></article>
 </div>
 <p>I share these projects and examples in my personal capacity.</p>
 </div>
