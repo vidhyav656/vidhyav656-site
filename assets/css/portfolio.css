@@ -1,0 +1,77 @@
+*{box-sizing:border-box}
+body{overflow-wrap:anywhere;--ink:#162f30;--green:#00675d;margin:auto;width:min(1120px,90%);background:#faf8f1;color:var(--ink);font:18px/1.6 system-ui}
+header,nav,footer,.actions{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid #bccac2}
+a{color:var(--green);text-underline-offset:5px}
+header a,footer a,.actions a{text-decoration:none;font-weight:600;font-size:15px}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible,pre:focus-visible{outline:3px solid #a54c26;outline-offset:5px}
+.logo{font: bold 23px Georgia;color:var(--ink);letter-spacing:-1px}
+.logo b{background:var(--ink);color:#faf8f1;padding:9px;border-radius:50%;font:italic bold 20px Georgia;margin-right:8px}
+
+main{padding:clamp(38px,6vw,84px) 0}
+
+h1,h2,h3{font:normal clamp(44px,6vw,84px)/1.02 Georgia;letter-spacing:-.05em;margin:20px 0}
+h2{font-size:clamp(32px,4vw,52px)}
+h3{font-size:30px;letter-spacing:-.025em}
+em{color:var(--green)}
+p{max-width:63ch}
+small{font:700 12px/1.5 monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--green)}
+.hero,.pair{display:grid;grid-template-columns:1.5fr 1fr;gap:6%;align-items:center}
+.pair{grid-template-columns:1fr 1fr;align-items:start;gap:32px}
+.actions{margin:30px 0}
+.primary{background:var(--green);color:white;padding:13px 22px;border-radius:6px}
+article,footer{border-top:1px solid #bccac2;margin-top:36px;padding-top:24px}
+
+footer{font-size:15px;margin:0 0 26px}
+.pair article{margin-top:12px}
+
+@media(max-width:820px){.hero,.pair{display:block}
+
+nav{gap:8px 16px}
+nav a{padding:6px 0}
+header{gap:12px}
+body{font-size:17px}
+.actions{gap:14px}
+h1{font-size:clamp(34px,10vw,64px)}
+}
+
+
+.skip{position:fixed;z-index:10;top:12px;left:12px;padding:12px;background:#faf8f1;border-radius:6px;transform:translateY(-180%)}
+.skip:focus{transform:translateY(0)}
+img,video{max-width:100%;height:auto}
+pre{overflow:auto;background:#e3efe9;padding:1rem}
+.post{max-width:70ch;margin:auto}
+.post h1{font-size:clamp(36px,5vw,62px)}
+.post h2{font-size:32px}
+nav a[aria-current]{text-decoration:underline}
+
+.portrait{margin:0;max-width:450px;justify-self:end}
+.portrait-photo{display:block;width:100%;height:auto;border-radius:18px}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px}
+.event-grid article{min-width:0;margin-top:0}
+.event-card figure{margin:0 0 16px}
+.event-photo{display:block;border-radius:12px;width:100%;height:auto;max-height:420px;object-fit:contain;background:#e9e9df}
+.event-card figcaption,.photo-credit{font-size:14px;color:#465e59;margin-top:8px}
+.highlight{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.callout{background:#e6eee4;border:1px solid #b5c9bc;border-radius:16px;padding:clamp(20px,4vw,40px)}
+.callout .primary{display:inline-block;margin-top:8px}
+.editions{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;max-width:740px}
+.editions dt{font-weight:700;white-space:nowrap}
+.editions dd{margin:0}
+@media(max-width:820px){.portrait{margin:16px auto 0;max-width:320px}.event-grid,.highlight{grid-template-columns:1fr}.highlight .event-photo{max-width:360px}.editions{gap:10px 12px}}
+.nav-link{display:inline-flex;align-items:center;min-height:32px;padding:4px 0}
+.logo{display:inline-flex;align-items:center;min-height:44px}
+.primary{display:inline-block}
+summary{cursor:pointer;min-height:32px;padding:4px 0;color:var(--green)}
+pre:focus-visible{outline-offset:2px}
+main:focus{outline:none}
+.breadcrumb{font-size:14px;color:#465e59;gap:8px;margin-bottom:28px;line-height:1.4}
+.breadcrumb ol{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:0;list-style:none}
+.breadcrumb li{display:inline-flex;align-items:center;gap:8px}
+.breadcrumb a{display:inline-flex;align-items:center;min-height:28px}
+.card-heading{font-size:30px;letter-spacing:-.025em}
+.download-details code{overflow-wrap:anywhere;font-size:0.85em}
+section{scroll-margin-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
