@@ -12,4 +12,7 @@ permalink: /about/
 <p>Those questions took me from frontend development into infrastructure and technical leadership. Today I lead a team working on enterprise web platforms.</p>
 <p>Outside work, I help run FOSS United Mumbai. Mentoring keeps me honest about what I understand. That’s also why I’m interested in how developers learn with AI.</p>
 <a href="{{ '/speaking/' | relative_url }}">See my community work →</a>
+<h2>Life beyond the role</h2>
+<p>I'm part of the core team and volunteer lead at FOSS United Mumbai, and a co-founder of Merge &amp; Rise. I enjoy speaking about technology, mentoring hackathon participants and helping students find their way into development.</p>
+<p><a href="{{ '/speaking/' | relative_url }}">Explore my community journey</a> · <a href="{{ '/work/' | relative_url }}#projects">See personal projects</a> · <a href="{{ '/writing/' | relative_url }}#newsletter">Read my newsletter</a></p>
 </div>
