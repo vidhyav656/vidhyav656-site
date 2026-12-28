@@ -1,0 +1,9 @@
+{% assign archive = site.static_files | where: "path", page.archive | first %}
+{% if archive %}
+  <div class="actions">
+    <a class="primary" download href="{{ page.archive | relative_url }}">Download {{ page.product }} · ZIP</a>
+    <span>Free for personal learning</span>
+  </div>
+{% else %}
+  <p><strong>Download coming soon.</strong> You can try the exercise below now.</p>
+{% endif %}
